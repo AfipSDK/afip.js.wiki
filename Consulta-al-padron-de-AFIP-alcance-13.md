@@ -19,7 +19,7 @@ const taxpayerDetails = await afip.RegisterScopeThirteen.getTaxpayerDetails(2011
 Para mas información acerca de este método ver el item 3.2 de la [especificación del Web service](http://www.afip.gob.ar/ws/ws-padron-a13/manual-ws-sr-padron-a13-v1.2.pdf)
 
 #### Obtener CUIT a partir de un DNI
-Debemos utilizar el metodo `GetTaxIDByDocument` pasando como parámetro el DNI del contribuyente. Nos devolverá el CUIT o `null` en caso de no existir en el padrón
+Debemos utilizar el metodo `getTaxIDByDocument` pasando como parámetro el DNI del contribuyente. Nos devolverá el CUIT o `null` en caso de no existir en el padrón
 
 ````js
 const taxID = await afip.RegisterScopeThirteen.getTaxIDByDocument(11111111) //Devuelve el CUIT correspondiente al DNI 11111111
