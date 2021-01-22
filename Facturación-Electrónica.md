@@ -15,6 +15,7 @@ _Nota: Aquí hablaremos de comprobante indistintamente si es una factura, nota d
 2. [Crear y asignar CAE a un comprobante](#crear-y-asignar-cae-a-un-comprobante)
 3. [Crear y asignar CAE a siguiente comprobante](#crear-y-asignar-cae-a-siguiente-comprobante)
 4. [Obtener información de un comprobante](#obtener-información-de-un-comprobante)
+5. [Obtener puntos de venta disponibles](#obtener-puntos-de-venta-disponibles)
 
 **Métodos para obtener los tipos de datos disponibles**
 1. [Obtener tipos de comprobantes disponibles](#obtener-tipos-de-comprobantes-disponibles)
@@ -107,6 +108,14 @@ else{
 ````
 
 Para mas información acerca de este método ver el item 4.19 de la [especificación del Web service](http://www.afip.gob.ar/fe/documentos/manual_desarrollador_COMPG_v2_10.pdf)
+
+
+#### Obtener puntos de venta disponibles
+
+````js
+const salesPoints= await afip.ElectronicBilling.getSalesPoints();
+````
+
 
 #### Obtener tipos de comprobantes disponibles
 ````js
