@@ -55,7 +55,7 @@ let data = {
 	'DocNro' 	: 0,  // Número de documento del comprador (0 consumidor final)
 	'CbteDesde' 	: 1,  // Número de comprobante o numero del primer comprobante en caso de ser mas de uno
 	'CbteHasta' 	: 1,  // Número de comprobante o numero del último comprobante en caso de ser mas de uno
-	'CbteFch' 	: parseInt(fecha.replace(/-/g, '')), // (Opcional) Fecha del comprobante (yyyymmdd) o fecha actual si es nulo
+	'CbteFch' 	: parseInt(date.replace(/-/g, '')), // (Opcional) Fecha del comprobante (yyyymmdd) o fecha actual si es nulo
 	'ImpTotal' 	: 121, // Importe total del comprobante
 	'ImpTotConc' 	: 0,   // Importe neto no gravado
 	'ImpNeto' 	: 100, // Importe neto gravado
