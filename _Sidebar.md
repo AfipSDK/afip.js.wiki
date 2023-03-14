@@ -9,4 +9,4 @@
 - [Consulta al padrón de constancia de inscripción](https://github.com/AfipSDK/afip.js/wiki/Consulta-al-padr%C3%B3n-de-constancia-de-inscripci%C3%B3n#acceso-a-los-m%C3%A9todos-de-consulta-al-padr%C3%B3n-de-constancia-de-inscripci%C3%B3n)
 - [Consulta al padron de AFIP alcance 10](https://github.com/AfipSDK/afip.js/wiki/Consulta-al-padron-de-AFIP-alcance-10)
 - [Consulta al padron de AFIP alcance 13](https://github.com/AfipSDK/afip.js/wiki/Consulta-al-padron-de-AFIP-alcance-13)
-- [🎉 Otro web service](https://afipsdk.com/pro/js/generic_web_service.html)
+- [🎉 Otro web service](https://afipsdk.com/wiki/js/generic_web_service.html)
